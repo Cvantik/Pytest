@@ -1,0 +1,23 @@
+# Virtual environments (looks like yours is named "Pytest" or standard venv)
+Pytest/
+venv/
+.venv/
+env/
+
+# Python & Pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Coverage & Test Reports
+.coverage
+htmlcov/
+report.html
+report.xml
+assets/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
