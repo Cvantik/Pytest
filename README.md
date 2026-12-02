@@ -1,4 +1,4 @@
-# tau-intro-to-pytest
+# TAU-Introduction-to-pytest
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Pytest_logo.svg/960px-Pytest_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="120" hspace="120" alt="pytest Logo" />
 
